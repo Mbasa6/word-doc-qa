@@ -1,0 +1,9 @@
+{
+  "vocab_size": 350,
+  "d_model": 128,
+  "n_heads": 4,
+  "n_layers": 6,
+  "d_ff": 256,
+  "max_seq_len": 64,
+  "dropout": 0.1
+}
